@@ -1,0 +1,103 @@
+{
+  "settings": {
+    "focus_duration_min": 50,
+    "short_break_min": 5,
+    "long_break_min": 15,
+    "long_break_interval": 4,
+    "sound_enabled": true,
+    "notifications_enabled": true,
+    "theme": "dark",
+    "weekly_target_hours": 20,
+    "monthly_target_hours": 80,
+    "tag_targets_hours": {}
+  },
+  "categories": [
+    "Work",
+    "Study",
+    "Personal",
+    "Project",
+    "Admin"
+  ],
+  "available_tags": [
+    "#Dump",
+    "#Study",
+    "#build",
+    "#revise",
+    "#DSA",
+    "#WORK"
+  ],
+  "tasks": [
+    {
+      "id": "10301a11",
+      "title": "revixe linux + revise pdf question",
+      "category": "revise",
+      "tags": [
+        "#revise"
+      ],
+      "completed": false,
+      "pomodoros": 0,
+      "target_pomodoros": 1,
+      "due_date": "2026-11-02",
+      "status": "tuesday",
+      "planner_status": "tuesday",
+      "created_at": "2026-11-02T15:54:13.659245"
+    },
+    {
+      "id": "b3f950fb",
+      "title": "find linux interview question and revise linx and add into sheet",
+      "category": "revise",
+      "tags": [
+        "#revise"
+      ],
+      "completed": true,
+      "pomodoros": 2,
+      "target_pomodoros": 1,
+      "due_date": "2026-11-02",
+      "status": "monday",
+      "planner_status": "monday",
+      "created_at": "2026-11-02T13:23:34.313624"
+    },
+    {
+      "id": "ac2ca4f1",
+      "title": "DSA",
+      "category": "DSA",
+      "tags": [
+        "#DSA"
+      ],
+      "completed": false,
+      "pomodoros": 0,
+      "target_pomodoros": 1,
+      "due_date": "2026-11-02",
+      "status": "monday",
+      "planner_status": "monday",
+      "created_at": "2026-11-02T13:15:28.484842"
+    }
+  ],
+  "brain_dumps": [
+    {
+      "id": "f87d9dc4",
+      "text": "on git  redme file add something animation relatted to edge devops",
+      "timestamp": "2026-11-02T15:54:49.920397"
+    },
+    {
+      "id": "991a557f",
+      "text": "can we see while verfying unit tesst can we create theread like runiung 2 or 3 file in same flow",
+      "timestamp": "2026-11-02T15:07:03.320472"
+    }
+  ],
+  "session_state": {
+    "pomodoro_cycle_count": 2,
+    "active_task_id": "b3f950fb"
+  },
+  "history": [
+    {
+      "id": "b0763684",
+      "date": "2026-11-02",
+      "timestamp": "2026-11-02T16:36:09.942626",
+      "type": "focus",
+      "duration_min": 50,
+      "task_id": "b3f950fb",
+      "task_title": "find linux interview question and revise linx and add into sheet"
+    }
+  ]
+}

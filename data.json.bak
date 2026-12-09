@@ -1,0 +1,100 @@
+{
+  "settings": {
+    "focus_duration_min": 25,
+    "short_break_min": 5,
+    "long_break_min": 15,
+    "long_break_interval": 4,
+    "sound_enabled": true,
+    "notifications_enabled": true,
+    "theme": "dark"
+  },
+  "categories": [
+    "Work",
+    "Firmware",
+    "DevOps",
+    "Automation",
+    "Testing"
+  ],
+  "tasks": [
+    {
+      "id": "5676b725",
+      "title": "Setup hardware watchdog driver",
+      "category": "Firmware",
+      "tags": [
+        "#Firmware"
+      ],
+      "completed": false,
+      "pomodoros": 0,
+      "target_pomodoros": 3,
+      "due_date": "2026-10-24",
+      "created_at": "2026-10-24T01:17:12.868054"
+    },
+    {
+      "id": "de2d516e",
+      "title": "bhushan",
+      "category": "Work",
+      "tags": [
+        "#Work"
+      ],
+      "completed": false,
+      "pomodoros": 0,
+      "target_pomodoros": 3,
+      "due_date": "2026-10-24",
+      "created_at": "2026-10-24T01:07:23.077831"
+    },
+    {
+      "id": "fd264baa",
+      "title": "Build automated test runner",
+      "category": "Automation",
+      "tags": [
+        "#Automation"
+      ],
+      "completed": false,
+      "pomodoros": 0,
+      "target_pomodoros": 3,
+      "due_date": "2026-10-24",
+      "created_at": "2026-10-24T01:02:10.558302"
+    },
+    {
+      "id": "task-1",
+      "title": "Implement Ceedling unit tests in source/ProjectSpecific",
+      "category": "Firmware",
+      "tags": [
+        "#Firmware",
+        "#Testing"
+      ],
+      "completed": false,
+      "pomodoros": 0,
+      "target_pomodoros": 4,
+      "due_date": "2026-10-23",
+      "created_at": "2026-10-23T10:00:00"
+    },
+    {
+      "id": "task-2",
+      "title": "Update TOML command scripts for Gemini CLI",
+      "category": "Automation",
+      "tags": [
+        "#Automation"
+      ],
+      "completed": false,
+      "pomodoros": 1,
+      "target_pomodoros": 2,
+      "due_date": "2026-10-23",
+      "created_at": "2026-10-23T11:00:00"
+    },
+    {
+      "id": "task-3",
+      "title": "Review Docker container build logs",
+      "category": "DevOps",
+      "tags": [
+        "#DevOps"
+      ],
+      "completed": false,
+      "pomodoros": 0,
+      "target_pomodoros": 1,
+      "due_date": "2026-10-23",
+      "created_at": "2026-10-23T12:00:00"
+    }
+  ],
+  "history": []
+}

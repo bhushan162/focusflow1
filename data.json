@@ -1,0 +1,331 @@
+{
+  "settings": {
+    "focus_duration_min": 50,
+    "short_break_min": 5,
+    "long_break_min": 15,
+    "long_break_interval": 4,
+    "sound_enabled": true,
+    "notifications_enabled": true,
+    "theme": "dark",
+    "weekly_target_hours": 20,
+    "monthly_target_hours": 80,
+    "tag_targets_hours": {}
+  },
+  "categories": [
+    "Work",
+    "Study",
+    "Personal",
+    "Project",
+    "Admin"
+  ],
+  "available_tags": [
+    "#Dump",
+    "#Study",
+    "#build",
+    "#revise",
+    "#DSA",
+    "#WORK"
+  ],
+  "tasks": [
+    {
+      "id": "bf24acba",
+      "title": "loook at Neovim  setup https://www.youtube.com/watch?v=VljhZ0e9zGE",
+      "category": "Work",
+      "tags": [
+        "#Work"
+      ],
+      "completed": true,
+      "completed_date": "2026-11-12",
+      "completed_at": "2026-11-12T22:51:33.162314",
+      "pomodoros": 0,
+      "target_pomodoros": 1,
+      "due_date": "2026-11-12",
+      "status": "thursday",
+      "planner_status": "thursday",
+      "created_at": "2026-11-12T22:44:29.721577"
+    },
+    {
+      "id": "683a9323",
+      "title": "resc file fix paln how we will monitpor pwm",
+      "category": "build",
+      "tags": [
+        "#build"
+      ],
+      "completed": true,
+      "pomodoros": 1,
+      "target_pomodoros": 1,
+      "due_date": "2026-11-05",
+      "status": "thursday",
+      "planner_status": "thursday",
+      "created_at": "2026-11-05T15:34:16.661453",
+      "completed_date": "2026-11-05"
+    },
+    {
+      "id": "30d83e43",
+      "title": "DSA",
+      "category": "DSA",
+      "tags": [
+        "#DSA"
+      ],
+      "completed": true,
+      "pomodoros": 1,
+      "target_pomodoros": 1,
+      "due_date": "2026-11-04",
+      "status": "thursday",
+      "planner_status": "thursday",
+      "created_at": "2026-11-04T18:22:07.102693",
+      "completed_date": "2026-11-04"
+    },
+    {
+      "id": "c73fb459",
+      "title": "learn renode : repl file 2",
+      "category": "Study",
+      "tags": [
+        "#Study"
+      ],
+      "completed": true,
+      "pomodoros": 1,
+      "target_pomodoros": 1,
+      "due_date": "2026-11-04",
+      "status": "wednesday",
+      "planner_status": "wednesday",
+      "created_at": "2026-11-04T16:27:31.423417",
+      "completed_date": "2026-11-04"
+    },
+    {
+      "id": "6e5be32d",
+      "title": "learn renode 1",
+      "category": "Study",
+      "tags": [
+        "#Study"
+      ],
+      "completed": true,
+      "pomodoros": 1,
+      "target_pomodoros": 1,
+      "due_date": "2026-11-04",
+      "status": "wednesday",
+      "planner_status": "wednesday",
+      "created_at": "2026-11-04T14:58:05.719120",
+      "completed_date": "2026-11-04"
+    },
+    {
+      "id": "14858e16",
+      "title": "Rreserch and come with resourse to learn renode come with final plan",
+      "category": "Study",
+      "tags": [
+        "#Study"
+      ],
+      "completed": true,
+      "pomodoros": 1,
+      "target_pomodoros": 1,
+      "due_date": "2026-11-03",
+      "status": "wednesday",
+      "planner_status": "wednesday",
+      "created_at": "2026-11-03T15:36:04.741222",
+      "completed_date": "2026-11-03"
+    },
+    {
+      "id": "6a131370",
+      "title": "can we see while verfying unit tesst can we create theread like runiung 2 or 3 file in same flow",
+      "category": "Work",
+      "tags": [
+        "#Work"
+      ],
+      "completed": true,
+      "pomodoros": 0,
+      "target_pomodoros": 1,
+      "due_date": "2026-11-03",
+      "status": "tuesday",
+      "planner_status": "tuesday",
+      "created_at": "2026-11-03T13:47:06.020315",
+      "completed_date": "2026-11-03"
+    },
+    {
+      "id": "0f67289e",
+      "title": "revise  git and github",
+      "category": "revise",
+      "tags": [
+        "#revise"
+      ],
+      "completed": true,
+      "pomodoros": 1,
+      "target_pomodoros": 1,
+      "due_date": "2026-11-03",
+      "status": "tuesday",
+      "planner_status": "tuesday",
+      "created_at": "2026-11-03T12:28:25.194710",
+      "completed_date": "2026-11-03"
+    },
+    {
+      "id": "10301a11",
+      "title": "revixe linux + revise pdf question",
+      "category": "revise",
+      "tags": [
+        "#revise"
+      ],
+      "completed": true,
+      "pomodoros": 0,
+      "target_pomodoros": 1,
+      "due_date": "2026-11-02",
+      "status": "tuesday",
+      "planner_status": "tuesday",
+      "created_at": "2026-11-02T15:54:13.659245",
+      "completed_date": "2026-11-02"
+    },
+    {
+      "id": "b3f950fb",
+      "title": "find linux interview question and revise linx and add into sheet",
+      "category": "revise",
+      "tags": [
+        "#revise"
+      ],
+      "completed": true,
+      "pomodoros": 3,
+      "target_pomodoros": 1,
+      "due_date": "2026-11-02",
+      "status": "monday",
+      "planner_status": "monday",
+      "created_at": "2026-11-02T13:23:34.313624",
+      "completed_date": "2026-11-02"
+    },
+    {
+      "id": "ac2ca4f1",
+      "title": "DSA",
+      "category": "DSA",
+      "tags": [
+        "#DSA"
+      ],
+      "completed": true,
+      "pomodoros": 1,
+      "target_pomodoros": 1,
+      "due_date": "2026-11-02",
+      "status": "tuesday",
+      "planner_status": "tuesday",
+      "created_at": "2026-11-02T13:15:28.484842",
+      "completed_date": "2026-11-02"
+    }
+  ],
+  "brain_dumps": [
+    {
+      "id": "09f00ca9",
+      "text": "we need to start weekly templat e",
+      "timestamp": "2026-11-17T12:38:27.890369"
+    },
+    {
+      "id": "c2dcacb0",
+      "text": "look at obsoidian setup and move our notes to obsidian ans sysnk with githib",
+      "timestamp": "2026-11-12T10:01:32.018501"
+    },
+    {
+      "id": "22803184",
+      "text": "create own MCP look at https://www.youtube.com/watch?v=YAy7kd5Nqm0 vedio",
+      "timestamp": "2026-11-12T09:02:02.746007"
+    },
+    {
+      "id": "24c1c627",
+      "text": "take innspiration from aninsh wagh portfolio make something like that , NOTE - anish waght instgram bio.",
+      "timestamp": "2026-11-11T11:16:28.438163"
+    },
+    {
+      "id": "96d1d242",
+      "text": "create AI system on personal laptop with help of openclaw and ollama",
+      "timestamp": "2026-11-11T11:15:32.334039"
+    }
+  ],
+  "session_state": {
+    "pomodoro_cycle_count": 2,
+    "active_task_id": "b3f950fb"
+  },
+  "history": [
+    {
+      "id": "b0763684",
+      "date": "2026-11-02",
+      "timestamp": "2026-11-02T16:36:09.942626",
+      "type": "focus",
+      "duration_min": 50,
+      "task_id": "b3f950fb",
+      "task_title": "find linux interview question and revise linx and add into sheet"
+    },
+    {
+      "id": "008a9b57",
+      "date": "2026-11-03",
+      "timestamp": "2026-11-03T12:24:38.598095",
+      "type": "focus",
+      "duration_min": 50,
+      "task_id": "ac2ca4f1",
+      "task_title": "DSA"
+    },
+    {
+      "id": "07fe9de1",
+      "date": "2026-11-03",
+      "timestamp": "2026-11-03T12:29:39.708746",
+      "type": "short_break",
+      "duration_min": 5,
+      "task_id": null,
+      "task_title": null
+    },
+    {
+      "id": "8795a9b8",
+      "date": "2026-11-03",
+      "timestamp": "2026-11-03T14:35:46.753235",
+      "type": "focus",
+      "duration_min": 50,
+      "task_id": "0f67289e",
+      "task_title": "revise  git and github"
+    },
+    {
+      "id": "1767045c",
+      "date": "2026-11-03",
+      "timestamp": "2026-11-03T17:04:22.831120",
+      "type": "focus",
+      "duration_min": 50,
+      "task_id": "14858e16",
+      "task_title": "Rreserch and come with resourse to learn renode come with final plan"
+    },
+    {
+      "id": "7fdd29e3",
+      "date": "2026-11-04",
+      "timestamp": "2026-11-04T16:37:49.904906",
+      "type": "focus",
+      "duration_min": 50,
+      "task_id": "6e5be32d",
+      "task_title": "learn renode 1"
+    },
+    {
+      "id": "a050f69e",
+      "date": "2026-11-04",
+      "timestamp": "2026-11-04T19:20:33.897332",
+      "type": "focus",
+      "duration_min": 50,
+      "task_id": "c73fb459",
+      "task_title": "learn renode : repl file 2"
+    },
+    {
+      "id": "35013373",
+      "date": "2026-11-05",
+      "timestamp": "2026-11-05T15:46:46.710887",
+      "type": "focus",
+      "duration_min": 50,
+      "task_id": "30d83e43",
+      "task_title": "DSA"
+    },
+    {
+      "id": "1e148602",
+      "date": "2026-11-05",
+      "timestamp": "2026-11-05T16:41:15.381559",
+      "type": "focus",
+      "duration_min": 50,
+      "task_id": "683a9323",
+      "task_title": "resc file fix paln how we will monitpor pwm"
+    },
+    {
+      "id": "868ed7ea",
+      "date": "2026-11-17",
+      "timestamp": "2026-11-17T13:48:02.599616",
+      "type": "focus",
+      "duration_min": 50,
+      "task_id": "b3f950fb",
+      "task_title": "find linux interview question and revise linx and add into sheet"
+    }
+  ]
+}
